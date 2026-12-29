@@ -1,0 +1,12 @@
+Command:
+curl -L https://api.github.com/repos/rym0ll/mcino-Introduction-to-Git-and-GitHub
+
+Output:
+{
+  "full_name": "rym0ll/mcino-Introduction-to-Git-and-GitHub",
+  "fork": true,
+  "parent": {
+    "full_name": "ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub",
+    "fork": false
+  }
+}
